@@ -154,6 +154,32 @@
                 <tbody>
                 
                     <tr>
+                        <td>2026-12-11</td>
+                        <td><span class="fuel-tag fuel-B7_STANDARD">Diesel (B7)</span></td>
+                        <td><strong>194.0</strong></td>
+                        <td>
+                            
+                                <span class="change-none">
+                                    +0.0p
+                                </span>
+                            
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <td>2026-12-11</td>
+                        <td><span class="fuel-tag fuel-E10">Petrol (E10)</span></td>
+                        <td><strong>161.0</strong></td>
+                        <td>
+                            
+                                <span class="change-none">
+                                    +0.0p
+                                </span>
+                            
+                        </td>
+                    </tr>
+                
+                    <tr>
                         <td>2026-12-10</td>
                         <td><span class="fuel-tag fuel-B7_STANDARD">Diesel (B7)</span></td>
                         <td><strong>194.0</strong></td>
@@ -210,7 +236,7 @@
         const fuelLabels = { 'E10': 'Petrol (E10)', 'E5': 'Premium Petrol (E5)', 'B7_STANDARD': 'Diesel (B7)', 'SDV': 'SDV' };
         const fuelColors = { 'E10': '#6ee7b7', 'B7_STANDARD': '#7dd3fc', 'E5': '#fde68a', 'SDV': '#d8b4fe' };
 
-        const chartData = {"B7_STANDARD": {"x": ["2026-12-09", "2026-12-10"], "y": [194.0, 194.0]}, "E10": {"x": ["2026-12-09", "2026-12-10"], "y": [161.0, 161.0]}};
+        const chartData = {"B7_STANDARD": {"x": ["2026-12-09", "2026-12-10", "2026-12-11"], "y": [194.0, 194.0, 194.0]}, "E10": {"x": ["2026-12-09", "2026-12-10", "2026-12-11"], "y": [161.0, 161.0, 161.0]}};
         const traces = [];
         for (const [key, series] of Object.entries(chartData)) {
             traces.push({
