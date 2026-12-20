@@ -121,6 +121,18 @@
 
         <div class="cards">
             
+            <div class="card">
+                <h3>Diesel (B7)</h3>
+                <div class="value">170.0p</div>
+                <div class="sub">Last updated Sat Dec 19</div>
+            </div>
+            
+            <div class="card">
+                <h3>Petrol (E10)</h3>
+                <div class="value">145.0p</div>
+                <div class="sub">Last updated Sat Dec 19</div>
+            </div>
+            
         </div>
 
         <div class="chart-container">
@@ -141,6 +153,28 @@
                 </thead>
                 <tbody>
                 
+                    <tr>
+                        <td>2026-12-19</td>
+                        <td><span class="fuel-tag fuel-B7_STANDARD">Diesel (B7)</span></td>
+                        <td><strong>170.0</strong></td>
+                        <td>
+                            
+                                —
+                            
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <td>2026-12-19</td>
+                        <td><span class="fuel-tag fuel-E10">Petrol (E10)</span></td>
+                        <td><strong>145.0</strong></td>
+                        <td>
+                            
+                                —
+                            
+                        </td>
+                    </tr>
+                
                 </tbody>
             </table>
         </div>
@@ -150,7 +184,7 @@
         const fuelLabels = { 'E10': 'Petrol (E10)', 'E5': 'Premium Petrol (E5)', 'B7_STANDARD': 'Diesel (B7)', 'SDV': 'SDV' };
         const fuelColors = { 'E10': '#6ee7b7', 'B7_STANDARD': '#7dd3fc', 'E5': '#fde68a', 'SDV': '#d8b4fe' };
 
-        const chartData = {};
+        const chartData = {"B7_STANDARD": {"x": ["2026-12-19"], "y": [170.0]}, "E10": {"x": ["2026-12-19"], "y": [145.0]}};
         const traces = [];
         for (const [key, series] of Object.entries(chartData)) {
             traces.push({
